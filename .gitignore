@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated data (reproducible via run_pipeline.py)
+data/raw/*.tsv
+data/processed/*.tsv
+results/figures/*.png
+results/tables/*.tsv
+results/reports/*.tsv
+results/reports/*.txt
+
+# OS
+.DS_Store
+*.swp
